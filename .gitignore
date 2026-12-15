@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Agents-Decision-Maker ---
+# Data: keep folder skeleton (.gitkeep), ignore every data file
+data/**
+!data/**/
+!data/**/.gitkeep
+# Experiment tracking and model artifacts
+mlruns/
+mlartifacts/
+wandb/
+checkpoints/
+*.ckpt
+*.pt
+*.safetensors

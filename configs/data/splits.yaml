@@ -1,0 +1,14 @@
+# Data splits. Values are decided in GĐ0/GĐ1 and recorded in an ADR; null = not decided yet.
+# AGENTS.md rule 4: agents must NEVER read data inside `holdout` unless a human says "open holdout".
+timezone: UTC
+train_start: null        # e.g. "2019-09-01"
+walk_forward:
+  train_window_days: null
+  test_window_days: null
+  step_days: null
+  purge_bars: null       # >= label horizon
+  embargo_bars: null
+holdout:
+  start: null            # e.g. last 6 months of available data, locked once set
+  end: null
+  locked: true
